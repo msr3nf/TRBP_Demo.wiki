@@ -1,4 +1,4 @@
-Validated in both human coronary scRNA-seq and murine VSMC culture (vehicle, galloflavin, or PDGF-BB treatments):
+Validated in both human coronary scRNA-seq and murine VSMCs _in vitro_ (vehicle, galloflavin, or PDGF-BB treatments):
 ![image](https://github.com/user-attachments/assets/a4275ed9-f87b-4589-8ca5-105125ed9da0)
 ![image](https://github.com/user-attachments/assets/312c0301-4360-48ee-890e-4fde16faa726)
 ![image](https://github.com/user-attachments/assets/7ecb8cbf-c576-471d-ad18-882a552da508)
